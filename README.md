@@ -23,11 +23,11 @@ and sets up some necessary components up for the best performance AND IT ACTUALL
 ## :warning: Requirements
 1. A 64bit Operating System
 
-2. The following packages packages
-* `wine`
-* `wine64` (non arch users)
-* `winetricks`
-* `md5sum`
+2. The following packages:
+  * `wine`
+  * `wine64` (non arch users)
+  * `winetricks`
+  * `md5sum`
 
 
 You can install them using your package manager, i.e. in Arch Linux:
