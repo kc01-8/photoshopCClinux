@@ -36,7 +36,7 @@ sudo pacman -S wine winetricks
 ``` 
 Or for Ubuntu:
 ```bash
-sudo dpkg --add-architecture i386 && sudo mkdir -p /etc/apt/keyrings && sudo wget -O /etc/apt/keyrings/winehq-archive.key https://dl.winehq.org/wine-builds/winehq.key && sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/$(lsb_release -sc)/winehq-$(lsb_release -sc).sources && sudo apt update && sudo apt install -y --install-recommends winehq-stable winetricks
+. /etc/os-release && sudo dpkg --add-architecture i386 && sudo mkdir -pm755 /etc/apt/keyrings && wget -qO- https://dl.winehq.org/wine-builds/winehq.key | sudo gpg --dearmor --yes -o /etc/apt/keyrings/winehq-archive.key && sudo wget -NP /etc/apt/sources.list.d/ "https://dl.winehq.org/wine-builds/${ID}/dists/${VERSION_CODENAME}/winehq-${VERSION_CODENAME}.sources" && sudo apt update && sudo apt install -y --install-recommends winehq-stable winetricks
 ```
 
 
